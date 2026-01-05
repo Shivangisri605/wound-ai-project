@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+data/wound_records.json
+models/*.h5
+models/*.pkl
+.streamlit/
+*.csv
